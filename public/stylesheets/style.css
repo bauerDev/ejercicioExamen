@@ -1,8 +1,142 @@
-body {
-  padding: 50px;
+@import "theme.css";
+
+
+body, html {
+  padding: 0px;
+  margin: 0px;
   font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+  background-color: var(--fondo_gris);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
-a {
-  color: #00B7FF;
+header{
+  background: linear-gradient(135deg, var(--morado_principal), var(--morado_secundario));
+  margin: 0px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+
+  h1{
+    margin: 20px;
+  }
+
+  nav ul{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    margin-right: 20px;
+  }
+
+  nav ul li{
+    list-style: none;
+  }
+
+  nav ul li a{
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.25s ease;
+    padding: 7px;
+  }
+
+  nav ul li a:hover{
+    background-color: rgba(255, 255, 255, 0.219);
+    border-radius: 5px;
+  }
+
 }
+
+main{
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+div#container{
+  width: 80vh;
+  height: 40vh;
+  display: flex;
+  flex-direction: row;
+  background-color: var(--fondo_claro);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.233);
+
+  div#izq{
+   padding: 20px;
+   gap: 10px;
+   align-items: center;
+
+   h2{
+    color: var(--morado_principal);
+    font-size: 2rem;
+   }
+
+   p{
+    color: rgba(68, 65, 65, 0.925);
+    line-height: 1.6;
+   }
+    
+  }
+
+  div#der{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    div#registrado{
+      width: 25rem;
+      height: 18rem;
+      display: flex;
+      background-color: var(--morado_principal);
+      justify-content: center;
+      align-items: center;
+      border-radius: 10px;
+      color: white;
+      font-size: 1.2rem;
+      transition: box-shadow 0.25s ease;
+    }
+
+    div#registrado:hover{
+      box-shadow: 0 12px 25px var(--morado_principal);
+    }
+
+    div#registrarse{
+      width: 25rem;
+      height: 18rem;
+      display: flex;
+      background-color: var(--morado_principal);
+      justify-content: center;
+      align-items: center;
+      border-radius: 10px;
+      color: white;
+      font-size: 1.2rem;
+      transition: box-shadow 0.25s ease;
+    }
+
+    div#registrarse:hover{
+      box-shadow: 0 12px 25px var(--morado_principal);
+    }
+
+  }
+
+}
+
+footer{
+  background-color: var(--footer);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 40px;
+  width: 100%;
+  padding: 18px;
+  font-size: 1em;
+
+
+}
+
